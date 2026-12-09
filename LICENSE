@@ -1,0 +1,22 @@
+M7L FILTER
+Copyright (c) 2026 M7L TEAM. All rights reserved.
+
+X: @m7lmisoz | Telegram: @m7lmisoz | YouTube: @androidplus4494 | Instagram: m7l.misoz
+
+You are allowed to:
+  - download and use M7L FILTER for free, for personal use;
+  - read and study the source code, and build it for your own personal use;
+  - share the official link to this repository or its Releases page.
+
+You are NOT allowed to, without written permission from M7L TEAM:
+  - re-upload, mirror or redistribute the app (the .exe) or the source code;
+  - sell the app, the source code, or any copy or modified version of them;
+  - publish a modified version, or release this work under another name or brand;
+  - remove or change the M7L TEAM name, accounts, links or this notice.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT
+SHALL M7L TEAM BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE
+SOFTWARE.
+
+Third-party code in third_party/imgui is Dear ImGui by Omar Cornut, under the MIT License
+(see third_party/imgui/LICENSE.txt). It keeps its own license.
